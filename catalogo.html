@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explora el catálogo completo de Maison Lumière: calzado, camisas, pantalones y accesorios de diseño francés.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://maison-lumiere.example/catalogo.html">
+    <title>Catálogo | Maison Lumière</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { brand: { 50: '#f7f5f2', 100: '#eee9e2', 500: '#9c7c5c', 700: '#6f543d', 900: '#2d241d' } } } } }</script>
+    <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"CollectionPage",
+    "name":"Catálogo Maison Lumière",
+    "url":"https://maison-lumiere.example/catalogo.html",
+    "description":"Colección de moda y accesorios de Maison Lumière.",
+    "mainEntity":{"@type":"ItemList","numberOfItems":20}
+  }
+  </script>
+</head>
+
+<body class="bg-stone-50 text-slate-900 antialiased">
+    <a href="#contenido"
+        class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2">Saltar
+        al contenido</a>
+    <header class="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur">
+        <nav aria-label="Navegación principal"
+            class="mx-auto flex max-w-7xl items-center gap-4 px-4 py-4 sm:px-6 lg:px-8"><a href="index.html"
+                class="shrink-0 text-xl font-black tracking-[0.18em]">MAISON LUMIÈRE</a>
+            <form action="catalogo.html" role="search" class="hidden flex-1 md:block"><label for="q"
+                    class="sr-only">Buscar productos</label><input id="q" name="q" type="search"
+                    placeholder="Buscar productos"
+                    class="w-full rounded-full border border-stone-300 bg-stone-50 px-5 py-2.5 text-sm focus:border-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/10">
+            </form>
+            <div class="ml-auto flex items-center gap-2"><a href="catalogo.html" aria-current="page"
+                    class="rounded-full bg-stone-100 px-3 py-2 text-sm font-bold">Catálogo</a><a href="#cuenta"
+                    class="rounded-full px-3 py-2 text-sm font-semibold hover:bg-stone-100">Cuenta</a><a
+                    href="carrito.html"
+                    class="rounded-full bg-slate-950 px-4 py-2 text-sm font-semibold text-white">Carrito · 3</a></div>
+        </nav>
+    </header>
+    <main id="contenido" class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <nav aria-label="Migas de pan" class="mb-6 text-sm text-slate-600">
+            <ol class="flex gap-2">
+                <li><a href="index.html" class="underline">Inicio</a></li>
+                <li aria-hidden="true">/</li>
+                <li aria-current="page">Catálogo</li>
+            </ol>
+        </nav>
+        <div class="flex flex-col gap-4 border-b border-stone-200 pb-8 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <p class="text-sm font-bold uppercase tracking-[0.2em] text-brand-700">Colección completa</p>
+                <h1 class="mt-2 text-4xl font-black tracking-tight sm:text-5xl">Catálogo</h1>
+                <p class="mt-3 text-slate-600">20 productos seleccionados para esta temporada.</p>
+            </div>
+            <p class="text-sm text-slate-500">Mostrando 1–20 de 20</p>
+        </div>
+        <form class="my-8 grid gap-4 rounded-2xl border border-stone-200 bg-white p-5 sm:grid-cols-3"
+            aria-label="Filtros del catálogo">
+            <div><label for="categoria" class="mb-2 block text-sm font-bold">Categoría</label><select id="categoria"
+                    name="categoria"
+                    class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 focus:border-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/10">
+                    <option value="">Todas</option>
+                    <option>Calzado</option>
+                    <option>Camisas</option>
+                    <option>Pantalones</option>
+                    <option>Accesorios</option>
+                </select></div>
+            <div><label for="talla" class="mb-2 block text-sm font-bold">Talla</label><select id="talla" name="talla"
+                    class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 focus:border-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900/10">
+                    <option value="">Todas</option>
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>38</option>
+                    <option>39</option>
+                    <option>40</option>
+                    <option>41</option>
+                </select></div>
+            <div class="flex items-end gap-3"><button type="submit"
+                    class="flex-1 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white hover:bg-slate-800">Aplicar
+                    filtros</button><button type="reset"
+                    class="rounded-xl border border-stone-300 px-5 py-3 font-bold hover:bg-stone-100">Limpiar</button>
+            </div>
+        </form>
+        <section aria-labelledby="productos-title">
+            <h2 id="productos-title" class="sr-only">Productos disponibles</h2>
+            <div class="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4">
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80"
+                                alt="Chaqueta beige moderna"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Nuevo</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Chaqueta Lumière</h3>
+                                <p class="mt-1 text-sm text-slate-500">Abrigos</p>
+                            </div>
+                            <p class="shrink-0 font-black">149 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80"
+                                alt="Camisa blanca elegante"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Nuevo</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Camisa Étoile</h3>
+                                <p class="mt-1 text-sm text-slate-500">Camisas</p>
+                            </div>
+                            <p class="shrink-0 font-black">79 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80"
+                                alt="Pantalón crema de vestir"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Nuevo</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Pantalón Rivoli</h3>
+                                <p class="mt-1 text-sm text-slate-500">Pantalones</p>
+                            </div>
+                            <p class="shrink-0 font-black">95 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80"
+                                alt="Zapato de tacón negro"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Nuevo</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Escarpín Opéra</h3>
+                                <p class="mt-1 text-sm text-slate-500">Calzado</p>
+                            </div>
+                            <p class="shrink-0 font-black">129 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"
+                                alt="Zapatilla roja urbana"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Sneaker Marais</h3>
+                                <p class="mt-1 text-sm text-slate-500">Calzado</p>
+                            </div>
+                            <p class="shrink-0 font-black">109 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=700&q=80"
+                                alt="Bolso de piel marrón"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Bolso Vendôme</h3>
+                                <p class="mt-1 text-sm text-slate-500">Accesorios</p>
+                            </div>
+                            <p class="shrink-0 font-black">139 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=700&q=80"
+                                alt="Vaqueros azules rectos"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Jean Bastille</h3>
+                                <p class="mt-1 text-sm text-slate-500">Pantalones</p>
+                            </div>
+                            <p class="shrink-0 font-black">89 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=80"
+                                alt="Gafas de sol oscuras"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Gafas Soleil</h3>
+                                <p class="mt-1 text-sm text-slate-500">Accesorios</p>
+                            </div>
+                            <p class="shrink-0 font-black">69 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80"
+                                alt="Blazer clásico"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Blazer Montaigne</h3>
+                                <p class="mt-1 text-sm text-slate-500">Abrigos</p>
+                            </div>
+                            <p class="shrink-0 font-black">169 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1564257577054-3d7c8f3f5a97?auto=format&fit=crop&w=700&q=80"
+                                alt="Top minimalista"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Top Saint-Germain</h3>
+                                <p class="mt-1 text-sm text-slate-500">Camisas</p>
+                            </div>
+                            <p class="shrink-0 font-black">59 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=700&q=80"
+                                alt="Pantalón negro elegante"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Pantalón Louvre</h3>
+                                <p class="mt-1 text-sm text-slate-500">Pantalones</p>
+                            </div>
+                            <p class="shrink-0 font-black">99 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=700&q=80"
+                                alt="Mocasín de piel"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Mocassín Concorde</h3>
+                                <p class="mt-1 text-sm text-slate-500">Calzado</p>
+                            </div>
+                            <p class="shrink-0 font-black">119 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=700&q=80"
+                                alt="Gabardina beige"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Gabardina Seine</h3>
+                                <p class="mt-1 text-sm text-slate-500">Abrigos</p>
+                            </div>
+                            <p class="shrink-0 font-black">189 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=80"
+                                alt="Camisa azul clara"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Camisa Lafayette</h3>
+                                <p class="mt-1 text-sm text-slate-500">Camisas</p>
+                            </div>
+                            <p class="shrink-0 font-black">74 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=80"
+                                alt="Falda plisada"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Falda Tuileries</h3>
+                                <p class="mt-1 text-sm text-slate-500">Pantalones</p>
+                            </div>
+                            <p class="shrink-0 font-black">84 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=700&q=80"
+                                alt="Bota negra de piel"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Bota Arc de Triomphe</h3>
+                                <p class="mt-1 text-sm text-slate-500">Calzado</p>
+                            </div>
+                            <p class="shrink-0 font-black">159 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1609803384069-19f3e5a70e75?auto=format&fit=crop&w=700&q=80"
+                                alt="Bufanda de lana"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Bufanda Atelier</h3>
+                                <p class="mt-1 text-sm text-slate-500">Accesorios</p>
+                            </div>
+                            <p class="shrink-0 font-black">49 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=700&q=80"
+                                alt="Cinturón de piel"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Cinturón République</h3>
+                                <p class="mt-1 text-sm text-slate-500">Accesorios</p>
+                            </div>
+                            <p class="shrink-0 font-black">55 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=80"
+                                alt="Vestido negro"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Vestido Palais</h3>
+                                <p class="mt-1 text-sm text-slate-500">Camisas</p>
+                            </div>
+                            <p class="shrink-0 font-black">129 €</p>
+                        </div>
+                    </a></article>
+                <article class="group"><a href="producto.html" class="block">
+                        <div class="relative overflow-hidden rounded-2xl bg-stone-200"><img
+                                src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80"
+                                alt="Sudadera casual"
+                                class="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
+                                width="700" height="875" loading="lazy"><span
+                                class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold">Disponible</span>
+                        </div>
+                        <div class="mt-4 flex items-start justify-between gap-3">
+                            <div>
+                                <h3 class="font-bold leading-tight">Sudadera Canal</h3>
+                                <p class="mt-1 text-sm text-slate-500">Camisas</p>
+                            </div>
+                            <p class="shrink-0 font-black">72 €</p>
+                        </div>
+                    </a></article>
+            </div>
+        </section>
+    </main>
+    <footer class="mt-16 bg-slate-950 text-stone-200">
+        <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+            <div>
+                <p class="text-lg font-black tracking-[0.16em] text-white">MAISON LUMIÈRE</p>
+                <p class="mt-4 text-sm text-stone-400">Moda contemporánea diseñada en Francia.</p>
+            </div>
+            <section>
+                <h2 class="font-bold text-white">Categorías</h2>
+                <ul class="mt-4 space-y-3 text-sm">
+                    <li><a href="catalogo.html">Calzado</a></li>
+                    <li><a href="catalogo.html">Camisas</a></li>
+                    <li><a href="catalogo.html">Pantalones</a></li>
+                    <li><a href="catalogo.html">Accesorios</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2 class="font-bold text-white">Legal</h2>
+                <ul class="mt-4 space-y-3 text-sm">
+                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="#">Privacidad</a></li>
+                    <li><a href="#">Sobre la marca</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2 class="font-bold text-white">Contacto</h2>
+                <address class="mt-4 text-sm not-italic text-stone-400">12 Rue de la Lumière, Paris<br><a
+                        href="mailto:bonjour@maison-lumiere.example">bonjour@maison-lumiere.example</a></address>
+            </section>
+        </div>
+        <div class="border-t border-slate-800 px-4 py-5 text-center text-xs text-stone-500">© 2026 Maison Lumière.
+            Prototipo académico.</div>
+    </footer>
+</body>
+
+</html>
